@@ -1,0 +1,22 @@
+# Virtual environment
+webcam_env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Audio and video outputs
+*.wav
+*.mp3
+*.mp4
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Gradio and cache
+.gradio/
+.cache/
+.env
+
